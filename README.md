@@ -21,6 +21,8 @@ I build full-stack products end-to-end from architecture to deployment. Most rec
 
 - [**Softline**](https://play.google.com/store/apps/details?id=com.chapterone.atlas&hl=en_IN) - Agentic CRM that does everything for your business (B2B SaaS).
 
+- [**Alexa Bar**](https://alexa-bar.vercel.app/) - Your Alexa smart home, right in the menu bar.
+
 - [**Callie**](https://callie-calls.vercel.app/) - A voice agent that helps you manage your calendar and memory using RAG and webhooks.
 
 - [**Cruxer**](https://cruxer.site) - A job description is only the starting point. Cruxer traces the product, the moment, and the team around it then turns that research into a sharp plan you can actually use.
