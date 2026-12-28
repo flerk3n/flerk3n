@@ -9,7 +9,7 @@
   <a href="https://flerk3n.com"><img src="https://img.shields.io/badge/flerk3n.com-111111?style=flat-square" alt="Website: flerk3n.com"></a>
   <a href="https://www.linkedin.com/in/flerk3n"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square" alt="LinkedIn"></a>
   <a href="https://x.com/flerk3n"><img src="https://img.shields.io/badge/X-111111?style=flat-square" alt="X"></a>
-  <a href="mailto:harshrj.dev@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square" alt="Email"></a>
+  <a href="mailto:hello@flerk3n.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square" alt="Email"></a>
 </p>
 
 <p align="center">
@@ -93,4 +93,4 @@
   <img src="assets/tech-stack.svg" width="100%" alt="TypeScript, JavaScript, Python, Swift, Kotlin, React, React Native, Next.js, Expo, Tailwind CSS, Three.js, OpenAI, Google Gemini, LangChain, ElevenLabs, ONNX Runtime, Node.js, Express, FastAPI, PostgreSQL, Supabase, MongoDB, Redis, Prisma, AWS, Docker, Cloudflare, Vercel, GitHub Actions, Stripe, Twilio">
 </p>
 
-<p align="center"><br><b>Hiring, or building something new?</b> <a href="mailto:harshrj.dev@gmail.com">Let's talk</a>.</p>
+<p align="center"><br><b>Hiring, or building something new?</b> <a href="mailto:hello@flerk3n.com">Let's talk</a>.</p>
