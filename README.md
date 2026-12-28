@@ -24,13 +24,13 @@
       <a href="https://usetwocan.pages.dev"><img src="assets/twocan.jpg" width="100%" alt="Twocan: a toucan holding a page, with the words Drop files, Share a link"></a>
       <b><a href="https://usetwocan.pages.dev">Twocan</a></b> · <a href="https://github.com/flerk3n/Twocan">code</a><br>
       Sends files browser to browser, end-to-end encrypted. No upload, no account.<br>
-      <sub>TypeScript · WebRTC · AES-256-GCM</sub>
+      <sub>React · TypeScript · WebRTC · AES-256-GCM</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://8pawns.pages.dev"><img src="assets/8pawns.jpg" width="100%" alt="8pawns: a 3D chessboard in an engraved garden"></a>
       <b><a href="https://8pawns.pages.dev">8pawns</a></b><br>
       A free chess coach from first move to about 1800, with human-like bots that run in your browser.<br>
-      <sub>Next.js · Maia-3 · Stockfish · ONNX Runtime</sub>
+      <sub>React · Next.js · Maia-3 · Stockfish · ONNX Runtime</sub>
     </td>
   </tr>
   <tr>
@@ -38,13 +38,13 @@
       <a href="https://cruxer.site"><img src="assets/cruxer.jpg" width="100%" alt="Cruxer: Walk in with a stronger answer"></a>
       <b><a href="https://cruxer.site">Cruxer</a></b><br>
       Turns a job description into a researched interview kit and a spoken mock interview.<br>
-      <sub>Next.js · Express · MongoDB · Whisper</sub>
+      <sub>React · Next.js · Express · MongoDB · Whisper</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://reporto-app.pages.dev"><img src="assets/reporto.jpg" width="100%" alt="Reporto: Your court bundle, done properly"></a>
       <b><a href="https://reporto-app.pages.dev">Reporto</a></b><br>
       Builds court bundles to each court's own rules. Your documents never leave your device.<br>
-      <sub>Next.js · TypeScript · in-browser PDF and OCR</sub>
+      <sub>React · Next.js · TypeScript · in-browser PDF and OCR</sub>
     </td>
   </tr>
   <tr>
@@ -72,7 +72,7 @@
       <a href="https://zerotocr.pages.dev"><img src="assets/zerotocr.jpg" width="100%" alt="Zero to Cr: When will you have 1 crore rupees?"></a>
       <b><a href="https://zerotocr.pages.dev">Zero to Cr</a></b><br>
       Shows the month you'll reach ₹1 crore, and what would bring it closer.<br>
-      <sub>TypeScript · Postgres · encrypted sync</sub>
+      <sub>React · TypeScript · Postgres · encrypted sync</sub>
     </td>
   </tr>
 </table>
