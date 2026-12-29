@@ -21,6 +21,17 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://mutebug.flerk3n.com"><img src="assets/mutebug.jpg" width="100%" alt="MuteBug: Would your tests notice a bug?"></a>
+    </td>
+    <td width="50%" valign="middle">
+      <b><a href="https://mutebug.flerk3n.com">MuteBug</a></b> · <a href="https://github.com/flerk3n/mutebug">code</a><br>
+      Puts small bugs into the code you just changed, runs your tests, and shows the ones nobody noticed. For Vitest, Jest and pytest, on pull requests and inside AI agents.<br><br>
+      Try it: <code>npx mutebug</code> or <code>uvx mutebug</code><br>
+      <sub>Rust · TypeScript · Python · MCP · GitHub Actions</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://usetwocan.pages.dev"><img src="assets/twocan.jpg" width="100%" alt="Twocan: a toucan holding a page, with the words Drop files, Share a link"></a>
       <b><a href="https://usetwocan.pages.dev">Twocan</a></b> · <a href="https://github.com/flerk3n/Twocan">code</a><br>
       Sends files browser to browser, end-to-end encrypted. No upload, no account.<br>
